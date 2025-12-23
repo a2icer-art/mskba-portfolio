@@ -5,10 +5,10 @@ Place (место проведения: зал, площадка и тд).
 
 # уточнения
 - Статус: использовать unconfirmed (исправлена опечатка).
-- Soft delete: используем стандартный SoftDeletes Laravel + поля deleted_by/is_deleted по необходимости.
+- Soft delete: используем стандартный SoftDeletes Laravel + поле deleted_by.
 - Auditing: предусмотреть created_by/updated_by и timestamps created_at/updated_at.
 - Alias: формировать SEF/ЧПУ от названия (slug).
-- Place type: указать обязательность поля и нужны ли seed-данные/enum.
+- Place type: поле обязательное; создать сущность/таблицу place_types и заполнить seed-данными/enum.
 
 # task_short_description
 Создать доменную сущность Place с указанными атрибутами и связями.
