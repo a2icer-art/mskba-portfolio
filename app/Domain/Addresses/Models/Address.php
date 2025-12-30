@@ -19,7 +19,6 @@ class Address extends Model
     protected $fillable = [
         'venue_id',
         'city',
-        'metro_id',
         'street',
         'building',
         'str_address',
